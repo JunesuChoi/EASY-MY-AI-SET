@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "playwright": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@cloudflare/mcp-server-playwright"
+            ],
+            "description": "Playwright MCP Server - AI 에이전트가 브라우저를 띄워 엔드투엔드(E2E) 테스트, 스크린샷 캡처, 클릭/입력 자동화를 수행합니다.",
+            "env": {
+                "PORT": "3456"
+            }
+        }
+    }
+}

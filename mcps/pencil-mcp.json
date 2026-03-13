@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "pencil": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@pencil-dev/mcp-server"
+            ],
+            "description": "Pencil Design MCP Server - AI 에이전트가 디자인 파일을 읽고 수정할 수 있게 합니다.",
+            "env": {
+                "PENCIL_API_URL": "http://localhost:3000"
+            }
+        }
+    }
+}

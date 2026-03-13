@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "openrag": {
+            "command": "uvx",
+            "args": [
+                "openrag-mcp"
+            ],
+            "description": "OpenRAG MCP Server - AI 에이전트가 로컬 지식베이스(문서, 데이터)에 연결하여 답변 정확도를 높입니다.",
+            "env": {
+                "OPENRAG_URL": "http://localhost:3000",
+                "OPENRAG_API_KEY": "YOUR_API_KEY_HERE"
+            }
+        }
+    }
+}
