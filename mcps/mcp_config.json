@@ -1,0 +1,31 @@
+{
+    "mcpServers": {
+        "chrome-devtools": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "chrome-devtools-mcp@latest"
+            ],
+            "description": "Chrome DevTools - 실시간 브라우저 디버깅, DOM/Network/Console 접근"
+        },
+        "playwright": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@playwright/mcp@latest"
+            ],
+            "description": "Playwright - 브라우저 자동화, E2E 테스트, 스크린샷"
+        },
+        "openrag": {
+            "command": "uvx",
+            "args": [
+                "openrag-mcp"
+            ],
+            "description": "OpenRAG - 문서 기반 RAG 지식 검색",
+            "env": {
+                "OPENRAG_URL": "http://localhost:3000",
+                "OPENRAG_API_KEY": "YOUR_API_KEY_HERE"
+            }
+        }
+    }
+}

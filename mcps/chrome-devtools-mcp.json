@@ -6,10 +6,7 @@
                 "-y",
                 "chrome-devtools-mcp@latest"
             ],
-            "description": "Chrome DevTools MCP Server - AI 에이전트가 브라우저의 DOM, Console, Network 탭에 직접 접근하여 디버깅 및 자동화를 수행합니다.",
-            "env": {
-                "PENCIL_API_URL": "http://localhost:3000"
-            }
+            "description": "Chrome DevTools - 실시간 브라우저 디버깅, DOM/Network/Console 접근"
         }
     }
 }
